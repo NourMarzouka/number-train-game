@@ -8,6 +8,8 @@ const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 // the numbers, texts and shop block, marked in index.html
 const data = html.split('/*VOICE-DATA-START*/')[1].split('/*VOICE-DATA-END*/')[0];
 const { LETTERS_AR, LETTERS_EN, TX, SHOP, SPOKEN: spokenForm } = new Function(data + '\nreturn {LETTERS_AR,LETTERS_EN,TX,SHOP,SPOKEN};')();
+// the play-time rest sentences (block marked in index.html)
+const RTX = new Function(html.split('/*REST-DATA-START*/')[1].split('/*REST-DATA-END*/')[0] + '\nreturn RTX;')();
 
 // same hash as vhash() in index.html
 function vhash(s) { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(36); }
@@ -20,6 +22,7 @@ const out = [];
 for (const lang of ['ar', 'en']) {
   const T = TX[lang], set = new Set();
   T.praise.forEach(p => set.add(p));
+  for (const k of ['restSay', 'restBack']) set.add(RTX[lang][k]); // play-time rest
   SPOKEN.forEach(k => { if (typeof T[k] !== 'string') throw new Error('missing text ' + lang + '.' + k); set.add(T[k]); });
   for (const L of lang === 'ar' ? LETTERS_AR : LETTERS_EN) {
     PER_NUMBER.forEach(k => set.add(T[k](L)));
