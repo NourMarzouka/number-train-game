@@ -408,7 +408,7 @@ html[lang=en] .credit.sm{direction:ltr}
 /*VOICE-DATA-START*/
 /* What the voice actually reads: a ta marbuta with no vowel after it (end of سَمَكَة، ذُرَة…) is read as a
    clear pausal "هْ" (سَمَكَهْ), so the voice never drops it and says "سَمَك". The screen keeps the normal spelling. */
-const SPOKEN=t=>String(t).replace(/ة(?![ً-ْ])/g,'هْ');
+const SPOKEN=t=>{t=String(t);if(typeof SAY_AS!=='undefined')for(const k in SAY_AS)t=t.split(k).join(SAY_AS[k]);return t.replace(/ة(?![ً-ْ])/g,'هْ');}; // SAY_AS (if a game has it): words the voice misreads, said another way
 /* The numbers 1 to 20. The game code calls them "letters" (it is shared with the letter games):
    ch = how the number is written (Arabic: ١٢٣, English: 123), n = its value, name = how it is said.
    WEMO = what each number's wagon carries (wagon 5 carries 5 of them). */
