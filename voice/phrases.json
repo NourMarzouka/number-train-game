@@ -116,6 +116,16 @@
  },
  {
   "lang": "ar",
+  "text": "تُصْبِحُ عَلَى خَيْرٍ يَا قِطَارِي",
+  "file": "1qc7ryp"
+ },
+ {
+  "lang": "ar",
+  "text": "صَبَاحُ الْخَيْرِ يَا قِطَارِي",
+  "file": "l2qr17"
+ },
+ {
+  "lang": "ar",
   "text": "هَدِيَّةٌ لَكَ! اِضْغَطْ عَلَيْهَا",
   "file": "o5ddbo"
  },
@@ -1108,6 +1118,16 @@
   "lang": "en",
   "text": "Welcome back! Let's keep building our train",
   "file": "11vz1ql"
+ },
+ {
+  "lang": "en",
+  "text": "Good night, my train",
+  "file": "mbc0i6"
+ },
+ {
+  "lang": "en",
+  "text": "Good morning, my train",
+  "file": "z9z79k"
  },
  {
   "lang": "en",

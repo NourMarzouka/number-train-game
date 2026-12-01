@@ -15,7 +15,7 @@ const RTX = new Function(html.split('/*REST-DATA-START*/')[1].split('/*REST-DATA
 function vhash(s) { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(36); }
 
 const SPOKEN = ['shopOpen', 'needMoney', 'needNumber', 'newWagon', 'trainTap', 'chooseGame', 'countAsk', 'traceOff', 'traceMore', 'traceStart', 'memoryAsk', 'roundDone',
-  'myLetters', 'locked', 'hello', 'welcomeBack', 'giftAsk', 'giftGot'];
+  'myLetters', 'locked', 'hello', 'welcomeBack', 'night', 'day', 'giftAsk', 'giftGot'];
 const PER_NUMBER = ['isThis', 'tryAgain', 'listenAsk', 'balloonAsk', 'traceAsk', 'traceDone'];
 
 const out = [];
