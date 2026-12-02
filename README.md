@@ -31,6 +31,12 @@ Offline: open [`portable/NumberTrain.html`](portable/NumberTrain.html) in any br
 - **Voices:** every sentence is spoken in children's voices. Praise uses only أحسنت، بارع، مجتهد.
 - **Parents area:** in the numbers book, press and hold «للأهل» to back up, restore or erase progress.
 
+## ⚠️ تنبيه وإخلاء مسؤولية / Disclaimer
+
+صُمّمت هذه اللعبة بعناية، لكنها قد تحتوي على أخطاء في النطق أو الكتابة أو المحتوى، فالأصوات مولّدة بالحاسوب. إن وجدتم خطأً فأخبرونا لنصلحه عبر [GitHub Issues](https://github.com/NourMarzouka/number-train-game/issues). تُقدَّم اللعبة كما هي، دون أي ضمان، والمصمّم غير مسؤول عن طريقة استخدامها ولا عن أي عواقب أو أضرار تنتج عن استخدامها. يُستحسن أن يلعب الأطفال تحت إشراف الأهل، وألّا تكون اللعبة بديلًا عن المعلّم.
+
+This game was made with care, but it may contain mistakes in pronunciation, spelling or content; the voices are computer-generated. If you find a mistake, please tell us through [GitHub Issues](https://github.com/NourMarzouka/number-train-game/issues) so we can fix it. The game is provided as is, without any warranty, and the designer is not responsible for how it is used or for any consequences or harm resulting from its use. Children should play under parental supervision, and the game is not a replacement for a teacher.
+
 ## للمطوّرين / For developers
 
 - `index.html` is the game. The numbers are in `LETTERS_AR` / `LETTERS_EN` (shared code with the letter games), the shop is in `SHOP`, and the train is drawn by `locoSVG()` and `wagonHTML()`.
