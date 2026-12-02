@@ -12,6 +12,8 @@ Designed by Nour Eldin Salah — a sadaqah jariyah for his parents, may God forg
 ▶️ **العب مباشرة في المتصفح / Play in the browser:** https://nourmarzouka.github.io/number-train-game/
 🎮 **كل الألعاب / All the games:** https://nourmarzouka.github.io/kids-learning-games/
 
+⬇️ **تحميل للعب بدون إنترنت / Download for offline play:** https://nourmarzouka.github.io/number-train-game/portable/NumberTrain.html
+
 بدون إنترنت: افتح الملف [`portable/NumberTrain.html`](portable/NumberTrain.html) في أي متصفح.
 Offline: open [`portable/NumberTrain.html`](portable/NumberTrain.html) in any browser.
 
